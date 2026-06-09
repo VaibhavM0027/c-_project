@@ -1,0 +1,42 @@
+# Build directories
+build/
+bin/
+obj/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Libraries
+*.lib
+*.a
+*.dll
+*.dylib
+*.so
+
+# Debug files
+*.pdb
+*.ilk
+*.exp
+
+# Maze save files
+maze_save.txt
+test_maze.txt
+
+# OS files
+.DS_Store
+Thumbs.db
